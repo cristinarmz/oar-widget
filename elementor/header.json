@@ -1,0 +1,603 @@
+{
+  "content": [
+    {
+      "id": "0000008",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "11",
+          "right": "40",
+          "bottom": "11",
+          "left": "40",
+          "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "rgba(0,0,0,.05)",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "0000002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "0000001",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>¿Quieres ser parte de nuestra Orden?</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.01,
+                  "sizes": []
+                },
+                "text_color": "#4a4a4a"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "0000007",
+          "elType": "column",
+          "settings": {
+            "content_position": "end",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 10,
+              "sizes": []
+            },
+            "_column_size": 50,
+            "_inline_size": 50
+          },
+          "elements": [
+            {
+              "id": "0000003",
+              "elType": "widget",
+              "settings": {
+                "text": "ES",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "background_color": "#f4fbfc",
+                "button_text_color": "#0b7d8c",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.12,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "rgba(0,0,0,.14)",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "7",
+                  "bottom": "3",
+                  "left": "7",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "0000004",
+              "elType": "widget",
+              "settings": {
+                "text": "EN",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "background_color": "transparent",
+                "button_text_color": "#8a8a8a",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.12,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "rgba(0,0,0,.1)",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "7",
+                  "bottom": "3",
+                  "left": "7",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "0000005",
+              "elType": "widget",
+              "settings": {
+                "text": "IT",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "background_color": "transparent",
+                "button_text_color": "#8a8a8a",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.12,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "rgba(0,0,0,.1)",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "7",
+                  "bottom": "3",
+                  "left": "7",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "0000006",
+              "elType": "widget",
+              "settings": {
+                "text": "PT",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "background_color": "transparent",
+                "button_text_color": "#8a8a8a",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.12,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "rgba(0,0,0,.1)",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "3",
+                  "right": "7",
+                  "bottom": "3",
+                  "left": "7",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0000013",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#3bb0ba",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "40",
+          "bottom": "0",
+          "left": "40",
+          "isLinked": false
+        },
+        "min_height": {
+          "unit": "px",
+          "size": 150,
+          "sizes": []
+        },
+        "height": "min-height",
+        "flex_align_items": "center",
+        "sticky": "top",
+        "sticky_offset": {
+          "unit": "px",
+          "size": 0,
+          "sizes": []
+        },
+        "z_index": 60
+      },
+      "elements": [
+        {
+          "id": "000000a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": 30
+          },
+          "elements": [
+            {
+              "id": "0000009",
+              "elType": "widget",
+              "settings": {
+                "html": "<a href=\"/\" style=\"display:flex;align-items:center;gap:14px;text-decoration:none\"><svg viewBox=\"0 0 52 56\" width=\"52\" height=\"56\" aria-hidden=\"true\"><path d=\"M26 20c-4-8-14-7-14 2 0 8 10 14 14 20 4-6 14-12 14-20 0-9-10-10-14-2z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"></path><path d=\"M26 4c-3 5 2 6 1 10-2-1-4 1-3 4 3-1 7-4 7-8 0-3-3-4-5-6z\" fill=\"#fff\"></path></svg><span style=\"display:block;line-height:1\"><span style=\"display:block;font-size:38px;font-weight:300;color:#fff;font-family:Poppins,sans-serif;letter-spacing:-.01em\">inquietar</span><span style=\"display:block;margin-top:4px;font-size:17px;font-weight:300;color:#fff;font-family:Poppins,sans-serif;opacity:.95\">agustinos recoletos</span></span></a>"
+              },
+              "elements": [],
+              "widgetType": "html"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "0000010",
+          "elType": "column",
+          "settings": {
+            "hide_tablet": "hidden-tablet",
+            "hide_mobile": "hidden-mobile",
+            "content_position": "center",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 44,
+              "sizes": []
+            },
+            "flex_justify_content": "center",
+            "_column_size": 45,
+            "_inline_size": 45
+          },
+          "elements": [
+            {
+              "id": "000000b",
+              "elType": "widget",
+              "settings": {
+                "title": "Nosotros",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#ffffff",
+                "link": {
+                  "url": "#nosotros",
+                  "is_external": "",
+                  "nofollow": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "000000c",
+              "elType": "widget",
+              "settings": {
+                "title": "Inquietos",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#ffffff",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "000000d",
+              "elType": "widget",
+              "settings": {
+                "title": "Dialoguemos",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#ffffff",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "000000e",
+              "elType": "widget",
+              "settings": {
+                "title": "Recursos",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#ffffff",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "000000f",
+              "elType": "widget",
+              "settings": {
+                "title": "Contáctanos",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#ffffff",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "0000012",
+          "elType": "column",
+          "settings": {
+            "hide_desktop": "hidden-desktop",
+            "content_position": "end",
+            "flex_justify_content": "flex-end",
+            "_column_size": 25,
+            "_inline_size": 25
+          },
+          "elements": [
+            {
+              "id": "0000011",
+              "elType": "widget",
+              "settings": {
+                "html": "<button type=\"button\" aria-label=\"Menu\" style=\"display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;padding:0 10px;border:0;background:transparent;cursor:pointer;margin-left:auto\"><span style=\"display:block;height:2px;background:#fff;border-radius:2px\"></span><span style=\"display:block;height:2px;background:#fff;border-radius:2px\"></span><span style=\"display:block;height:2px;background:#fff;border-radius:2px\"></span></button>"
+              },
+              "elements": [],
+              "widgetType": "html"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0000016",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#34a2ac"
+      },
+      "elements": [
+        {
+          "id": "0000015",
+          "elType": "column",
+          "settings": {
+            "hide_desktop": "hidden-desktop",
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0000014",
+              "elType": "widget",
+              "settings": {
+                "html": "<nav style=\"display:flex;flex-direction:column;padding:8px 40px 28px;background:#34a2ac\"><a href=\"#nosotros\" style=\"padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;letter-spacing:.2em;color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;text-decoration:none\">Nosotros</a><a href=\"#\" style=\"padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;letter-spacing:.2em;color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;text-decoration:none\">Inquietos</a><a href=\"#\" style=\"padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;letter-spacing:.2em;color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;text-decoration:none\">Dialoguemos</a><a href=\"#\" style=\"padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;letter-spacing:.2em;color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;text-decoration:none\">Recursos</a><a href=\"#\" style=\"padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;letter-spacing:.2em;color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;text-decoration:none\">Contáctanos</a></nav>"
+              },
+              "elements": [],
+              "widgetType": "html"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Inquietar - Header",
+  "type": "header"
+}

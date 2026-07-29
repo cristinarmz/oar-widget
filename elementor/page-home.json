@@ -1,0 +1,1146 @@
+{
+  "content": [
+    {
+      "id": "000002e",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#fafafa",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        },
+        "position": "relative"
+      },
+      "elements": [
+        {
+          "id": "000002d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "000001b",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "gap": "no",
+                "background_background": "classic",
+                "background_color": "#eef1f2",
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 30,
+                  "spread": 0,
+                  "color": "rgba(0,0,0,.08)"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "34",
+                  "bottom": "26",
+                  "left": "34",
+                  "isLinked": false
+                },
+                "width": {
+                  "unit": "px",
+                  "size": 1120,
+                  "sizes": []
+                },
+                "_position": "absolute",
+                "_offset_orientation_h": "start",
+                "_offset_x": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "_offset_orientation_v": "start",
+                "_offset_y": {
+                  "unit": "px",
+                  "size": 44,
+                  "sizes": []
+                },
+                "z_index": 30,
+                "flex_align_items": "center"
+              },
+              "elements": [
+                {
+                  "id": "0000018",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 65,
+                    "_inline_size": 65
+                  },
+                  "elements": [
+                    {
+                      "id": "0000017",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<div style=\"display:flex;align-items:center;gap:26px;font-family:Poppins,sans-serif\"><div style=\"line-height:1\"><div style=\"font-size:15px;font-weight:500;letter-spacing:.24em;color:#3bb0ba\">NUEVA TEMPORADA</div><div style=\"margin-top:2px;font-size:52px;font-weight:700;letter-spacing:.02em;color:#0b7d8c\">T4</div></div><div style=\"line-height:1\"><div style=\"font-size:26px;font-weight:600;letter-spacing:.06em;color:#0b7d8c\">INQUIETAR</div><div style=\"font-size:22px;font-weight:300;font-style:italic;color:#3bb0ba;text-align:right\">podcast</div></div></div>"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "000001a",
+                  "elType": "column",
+                  "settings": {
+                    "content_position": "end",
+                    "_column_size": 35,
+                    "_inline_size": 35
+                  },
+                  "elements": [
+                    {
+                      "id": "0000019",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Escuchar podcast",
+                        "link": {
+                          "url": "#podcast",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "background_color": "#0b7d8c",
+                        "button_text_color": "#ffffff",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": true
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.16,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "uppercase",
+                        "background_hover_color": "#0a6a77",
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "30",
+                          "bottom": "16",
+                          "left": "30",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "000002c",
+              "elType": "section",
+              "settings": {
+                "gap": "no",
+                "flex_align_items": "flex-end"
+              },
+              "elements": [
+                {
+                  "id": "000001d",
+                  "elType": "column",
+                  "settings": {
+                    "align_self": "flex-end",
+                    "padding": {
+                      "unit": "px",
+                      "top": "240",
+                      "right": "0",
+                      "bottom": "120",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_column_size": 43,
+                    "_inline_size": 43
+                  },
+                  "elements": [
+                    {
+                      "id": "000001c",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "Encuentra<br>tu camino,<br><strong>tu vocación…</strong>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 76,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "200",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.01,
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.16,
+                          "sizes": []
+                        },
+                        "text_color": "#222222"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "000002b",
+                  "elType": "column",
+                  "settings": {
+                    "align_self": "flex-end",
+                    "_column_size": 57,
+                    "_inline_size": 57
+                  },
+                  "elements": [
+                    {
+                      "id": "000002a",
+                      "elType": "section",
+                      "settings": {
+                        "gap": "no"
+                      },
+                      "elements": [
+                        {
+                          "id": "0000029",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 60,
+                            "_inline_size": 60
+                          },
+                          "elements": [
+                            {
+                              "id": "0000021",
+                              "elType": "section",
+                              "settings": {
+                                "background_background": "classic",
+                                "background_image": {
+                                  "url": "https://placehold.co/900x760/2b3236/ffffff?text=Imagen+destacada+1",
+                                  "id": "",
+                                  "alt": "",
+                                  "source": "library"
+                                },
+                                "background_position": "center center",
+                                "background_size": "cover",
+                                "background_overlay_background": "gradient",
+                                "background_overlay_color": "rgba(15,22,26,.86)",
+                                "background_overlay_color_b": "rgba(15,22,26,0)",
+                                "background_overlay_gradient_angle": {
+                                  "unit": "deg",
+                                  "size": 0,
+                                  "sizes": []
+                                },
+                                "background_overlay_gradient_type": "linear",
+                                "min_height": {
+                                  "unit": "px",
+                                  "size": 380,
+                                  "sizes": []
+                                },
+                                "height": "min-height",
+                                "padding": {
+                                  "unit": "px",
+                                  "top": "40",
+                                  "right": "44",
+                                  "bottom": "46",
+                                  "left": "44",
+                                  "isLinked": false
+                                },
+                                "flex_justify_content": "flex-end",
+                                "flex_direction": "column"
+                              },
+                              "elements": [
+                                {
+                                  "id": "0000020",
+                                  "elType": "column",
+                                  "settings": {
+                                    "_column_size": 100,
+                                    "_inline_size": 100
+                                  },
+                                  "elements": [
+                                    {
+                                      "id": "000001e",
+                                      "elType": "widget",
+                                      "settings": {
+                                        "title": "Lectio Divina 14º Domingo Ordinario: Vengan a mí y les daré alivio",
+                                        "header_size": "h3",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Poppins",
+                                        "typography_font_size": {
+                                          "unit": "px",
+                                          "size": 30,
+                                          "sizes": []
+                                        },
+                                        "typography_font_weight": "600",
+                                        "typography_letter_spacing": {
+                                          "unit": "em",
+                                          "size": 0.05,
+                                          "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                          "unit": "em",
+                                          "size": 1.35,
+                                          "sizes": []
+                                        },
+                                        "title_color": "#ffffff"
+                                      },
+                                      "elements": [],
+                                      "widgetType": "heading"
+                                    },
+                                    {
+                                      "id": "000001f",
+                                      "elType": "widget",
+                                      "settings": {
+                                        "html": "<span style=\"display:block;width:120px;height:3px;margin-top:26px;background:#fff\"></span>"
+                                      },
+                                      "elements": [],
+                                      "widgetType": "html"
+                                    }
+                                  ],
+                                  "isInner": false
+                                }
+                              ],
+                              "isInner": true
+                            }
+                          ],
+                          "isInner": false
+                        },
+                        {
+                          "id": "0000028",
+                          "elType": "column",
+                          "settings": {
+                            "_column_size": 40,
+                            "_inline_size": 40
+                          },
+                          "elements": [
+                            {
+                              "id": "0000024",
+                              "elType": "section",
+                              "settings": {
+                                "background_background": "classic",
+                                "background_image": {
+                                  "url": "https://placehold.co/600x380/3d4a52/ffffff?text=Imagen+destacada+2",
+                                  "id": "",
+                                  "alt": "",
+                                  "source": "library"
+                                },
+                                "background_position": "center center",
+                                "background_size": "cover",
+                                "background_overlay_background": "gradient",
+                                "background_overlay_color": "rgba(15,22,26,.86)",
+                                "background_overlay_color_b": "rgba(15,22,26,0)",
+                                "background_overlay_gradient_angle": {
+                                  "unit": "deg",
+                                  "size": 0,
+                                  "sizes": []
+                                },
+                                "background_overlay_gradient_type": "linear",
+                                "min_height": {
+                                  "unit": "px",
+                                  "size": 380,
+                                  "sizes": []
+                                },
+                                "height": "min-height",
+                                "padding": {
+                                  "unit": "px",
+                                  "top": "34",
+                                  "right": "32",
+                                  "bottom": "0",
+                                  "left": "32",
+                                  "isLinked": false
+                                },
+                                "flex_justify_content": "flex-start",
+                                "flex_direction": "column"
+                              },
+                              "elements": [
+                                {
+                                  "id": "0000023",
+                                  "elType": "column",
+                                  "settings": {
+                                    "_column_size": 100,
+                                    "_inline_size": 100
+                                  },
+                                  "elements": [
+                                    {
+                                      "id": "0000022",
+                                      "elType": "widget",
+                                      "settings": {
+                                        "title": "Lectio Divina 13º Domingo Ordinario: La cruz que libera",
+                                        "header_size": "h3",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Poppins",
+                                        "typography_font_size": {
+                                          "unit": "px",
+                                          "size": 23,
+                                          "sizes": []
+                                        },
+                                        "typography_font_weight": "600",
+                                        "typography_letter_spacing": {
+                                          "unit": "em",
+                                          "size": 0.05,
+                                          "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                          "unit": "em",
+                                          "size": 1.4,
+                                          "sizes": []
+                                        },
+                                        "title_color": "#ffffff"
+                                      },
+                                      "elements": [],
+                                      "widgetType": "heading"
+                                    }
+                                  ],
+                                  "isInner": false
+                                }
+                              ],
+                              "isInner": true
+                            },
+                            {
+                              "id": "0000027",
+                              "elType": "section",
+                              "settings": {
+                                "background_background": "classic",
+                                "background_image": {
+                                  "url": "https://placehold.co/600x380/4b4a44/ffffff?text=Imagen+destacada+3",
+                                  "id": "",
+                                  "alt": "",
+                                  "source": "library"
+                                },
+                                "background_position": "center center",
+                                "background_size": "cover",
+                                "background_overlay_background": "gradient",
+                                "background_overlay_color": "rgba(15,22,26,.86)",
+                                "background_overlay_color_b": "rgba(15,22,26,0)",
+                                "background_overlay_gradient_angle": {
+                                  "unit": "deg",
+                                  "size": 0,
+                                  "sizes": []
+                                },
+                                "background_overlay_gradient_type": "linear",
+                                "min_height": {
+                                  "unit": "px",
+                                  "size": 380,
+                                  "sizes": []
+                                },
+                                "height": "min-height",
+                                "padding": {
+                                  "unit": "px",
+                                  "top": "34",
+                                  "right": "32",
+                                  "bottom": "0",
+                                  "left": "32",
+                                  "isLinked": false
+                                },
+                                "flex_justify_content": "flex-start",
+                                "flex_direction": "column"
+                              },
+                              "elements": [
+                                {
+                                  "id": "0000026",
+                                  "elType": "column",
+                                  "settings": {
+                                    "_column_size": 100,
+                                    "_inline_size": 100
+                                  },
+                                  "elements": [
+                                    {
+                                      "id": "0000025",
+                                      "elType": "widget",
+                                      "settings": {
+                                        "title": "11º Domingo Ordinario: La mies es mucha y los trabajadores, pocos",
+                                        "header_size": "h3",
+                                        "typography_typography": "custom",
+                                        "typography_font_family": "Poppins",
+                                        "typography_font_size": {
+                                          "unit": "px",
+                                          "size": 23,
+                                          "sizes": []
+                                        },
+                                        "typography_font_weight": "600",
+                                        "typography_letter_spacing": {
+                                          "unit": "em",
+                                          "size": 0.05,
+                                          "sizes": []
+                                        },
+                                        "typography_line_height": {
+                                          "unit": "em",
+                                          "size": 1.4,
+                                          "sizes": []
+                                        },
+                                        "title_color": "#ffffff"
+                                      },
+                                      "elements": [],
+                                      "widgetType": "heading"
+                                    }
+                                  ],
+                                  "isInner": false
+                                }
+                              ],
+                              "isInner": true
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0000044",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "120",
+          "left": "0",
+          "isLinked": false
+        },
+        "content_width": {
+          "unit": "px",
+          "size": 1440,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "0000043",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0000040",
+              "elType": "widget",
+              "settings": {
+                "title": "Nosotros",
+                "header_size": "h2",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 44,
+                  "sizes": []
+                },
+                "typography_font_weight": "300",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.16,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "#222222",
+                "align": "center"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "0000041",
+              "elType": "widget",
+              "settings": {
+                "color": "#3bb0ba",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "width": {
+                  "unit": "px",
+                  "size": 90,
+                  "sizes": []
+                },
+                "align": "center"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "0000042",
+              "elType": "widget",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "spacer"
+            },
+            {
+              "id": "000003f",
+              "elType": "section",
+              "settings": {
+                "gap": "no"
+              },
+              "elements": [
+                {
+                  "id": "0000032",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "000002f",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/78x78/3bb0ba/ffffff?text=%2B",
+                          "id": "",
+                          "alt": "icono Corazón",
+                          "source": "library"
+                        },
+                        "image_custom_dimension": {
+                          "width": "78",
+                          "height": "78"
+                        },
+                        "image_size": "custom"
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    },
+                    {
+                      "id": "0000030",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<h4>Somos <strong>Corazón</strong></h4>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.09,
+                          "sizes": []
+                        },
+                        "text_color": "#222222",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "0000031",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Somos <strong>corazones</strong> que desean vivir con pasión el evangelio en comunidad de hermanos para ser signos del amor de Dios en el mundo.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.85,
+                          "sizes": []
+                        },
+                        "text_color": "#5c5c5c",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "0000036",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "0000033",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/78x78/3bb0ba/ffffff?text=%2B",
+                          "id": "",
+                          "alt": "icono Fuego",
+                          "source": "library"
+                        },
+                        "image_custom_dimension": {
+                          "width": "78",
+                          "height": "78"
+                        },
+                        "image_size": "custom"
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    },
+                    {
+                      "id": "0000034",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<h4>Somos <strong>Fuego</strong></h4>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.09,
+                          "sizes": []
+                        },
+                        "text_color": "#222222",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "0000035",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Somos <strong>fuego del Espíritu</strong> que queremos transformar nuestra realidad para ser luz en la noche de los más necesitados.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.85,
+                          "sizes": []
+                        },
+                        "text_color": "#5c5c5c",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "000003a",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "0000037",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/78x78/3bb0ba/ffffff?text=%2B",
+                          "id": "",
+                          "alt": "icono Misión",
+                          "source": "library"
+                        },
+                        "image_custom_dimension": {
+                          "width": "78",
+                          "height": "78"
+                        },
+                        "image_size": "custom"
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    },
+                    {
+                      "id": "0000038",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<h4>Somos <strong>Misión</strong></h4>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.09,
+                          "sizes": []
+                        },
+                        "text_color": "#222222",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "0000039",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Somos <strong>misioneros de Dios</strong> al servicio de la Iglesia entre los más pobres, llevando con amor nuestro ministerio y la cruz de cada día.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.85,
+                          "sizes": []
+                        },
+                        "text_color": "#5c5c5c",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "000003e",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "_column_size": 25,
+                    "_inline_size": 25
+                  },
+                  "elements": [
+                    {
+                      "id": "000003b",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/78x78/3bb0ba/ffffff?text=%2B",
+                          "id": "",
+                          "alt": "icono Búsqueda",
+                          "source": "library"
+                        },
+                        "image_custom_dimension": {
+                          "width": "78",
+                          "height": "78"
+                        },
+                        "image_size": "custom"
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    },
+                    {
+                      "id": "000003c",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<h4>Somos <strong>Búsqueda</strong></h4>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.09,
+                          "sizes": []
+                        },
+                        "text_color": "#222222",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "000003d",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Somos <strong>corazones inquietos</strong> que nos esforzamos en la constante búsqueda de la verdad, la amistad, el servicio, el consuelo y principalmente a Dios.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.85,
+                          "sizes": []
+                        },
+                        "text_color": "#5c5c5c",
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "000004c",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#3bb0ba",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "size": 34,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "0000046",
+          "elType": "column",
+          "settings": {
+            "_column_size": 10,
+            "_inline_size": 10
+          },
+          "elements": [
+            {
+              "id": "0000045",
+              "elType": "widget",
+              "settings": {
+                "html": "<span style=\"position:relative;display:flex;align-items:center;justify-content:center;width:74px;height:74px;flex:none;border-radius:50%;background:rgba(255,255,255,.16)\"><style>@keyframes iq-pulse{0%{transform:scale(1);opacity:.55}70%{transform:scale(2.1);opacity:0}100%{transform:scale(2.1);opacity:0}}</style><span style=\"position:absolute;inset:0;border-radius:50%;background:rgba(255,255,255,.4);animation:iq-pulse 2.6s ease-out infinite\"></span><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z\"></path><path d=\"M5 11a7 7 0 0 0 14 0\"></path><path d=\"M12 18v3\"></path></svg></span>"
+              },
+              "elements": [],
+              "widgetType": "html"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "0000049",
+          "elType": "column",
+          "settings": {
+            "_column_size": 55,
+            "_inline_size": 55
+          },
+          "elements": [
+            {
+              "id": "0000047",
+              "elType": "widget",
+              "settings": {
+                "title": "Inquietar podcast",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.3,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "title_color": "rgba(255,255,255,.85)"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "0000048",
+              "elType": "widget",
+              "settings": {
+                "editor": "Déjate <strong>inquietar</strong> cada semana",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "typography_font_weight": "200",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.02,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "text_color": "#ffffff"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "000004b",
+          "elType": "column",
+          "settings": {
+            "content_position": "end",
+            "_column_size": 35,
+            "_inline_size": 35
+          },
+          "elements": [
+            {
+              "id": "000004a",
+              "elType": "widget",
+              "settings": {
+                "text": "Escuchar podcast",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "background_color": "#ffffff",
+                "button_text_color": "#0b7d8c",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_letter_spacing": {
+                  "unit": "em",
+                  "size": 0.16,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase",
+                "background_hover_color": "#0b7d8c",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "19",
+                  "right": "40",
+                  "bottom": "19",
+                  "left": "40",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Inquietar - Home",
+  "type": "page"
+}

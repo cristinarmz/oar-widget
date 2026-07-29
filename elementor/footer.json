@@ -1,0 +1,600 @@
+{
+  "content": [
+    {
+      "id": "0000062",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "background_background": "classic",
+        "background_color": "#1e2427",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "40",
+          "left": "0",
+          "isLinked": false
+        },
+        "content_width": {
+          "unit": "px",
+          "size": 1440,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "0000061",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "000005a",
+              "elType": "section",
+              "settings": {
+                "gap": "no"
+              },
+              "elements": [
+                {
+                  "id": "000004f",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    },
+                    "_column_size": 42,
+                    "_inline_size": 42
+                  },
+                  "elements": [
+                    {
+                      "id": "000004d",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/230x74/1e2427/ffffff?text=Logo+OAR",
+                          "id": "",
+                          "alt": "Logo OAR",
+                          "source": "library"
+                        },
+                        "image_custom_dimension": {
+                          "width": "230",
+                          "height": "74"
+                        },
+                        "image_size": "custom"
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    },
+                    {
+                      "id": "000004e",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Un proyecto de la Orden de Agustinos Recoletos que, más que acompañar a corazones inquietos, busca inquietar a todos los jóvenes.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.9,
+                          "sizes": []
+                        },
+                        "text_color": "#8d989d"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "0000059",
+                  "elType": "column",
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "_column_size": 58,
+                    "_inline_size": 58
+                  },
+                  "elements": [
+                    {
+                      "id": "0000055",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Redes sociales",
+                        "header_size": "h4",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.26,
+                          "sizes": []
+                        },
+                        "typography_text_transform": "uppercase",
+                        "title_color": "#ffffff"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "0000057",
+                      "elType": "section",
+                      "settings": {
+                        "gap": "no"
+                      },
+                      "elements": [
+                        {
+                          "id": "0000056",
+                          "elType": "column",
+                          "settings": {
+                            "flex_wrap": "wrap",
+                            "flex_direction": "row",
+                            "flex_gap": {
+                              "unit": "px",
+                              "size": 14,
+                              "sizes": []
+                            },
+                            "_column_size": 100,
+                            "_inline_size": 100
+                          },
+                          "elements": [
+                            {
+                              "id": "0000050",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Instagram",
+                                "link": {
+                                  "url": "https://www.instagram.com/inquietar.oar/",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "background_color": "transparent",
+                                "button_text_color": "#cfd6d9",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Poppins",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_letter_spacing": {
+                                  "unit": "em",
+                                  "size": 0.06,
+                                  "sizes": []
+                                },
+                                "typography_text_transform": "uppercase",
+                                "border_border": "solid",
+                                "border_width": {
+                                  "unit": "px",
+                                  "top": "1",
+                                  "right": "1",
+                                  "bottom": "1",
+                                  "left": "1",
+                                  "isLinked": true
+                                },
+                                "border_color": "rgba(255,255,255,.16)",
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "11",
+                                  "right": "20",
+                                  "bottom": "11",
+                                  "left": "20",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            },
+                            {
+                              "id": "0000051",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Facebook",
+                                "link": {
+                                  "url": "https://www.facebook.com/inquietar.oar",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "background_color": "transparent",
+                                "button_text_color": "#cfd6d9",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Poppins",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_letter_spacing": {
+                                  "unit": "em",
+                                  "size": 0.06,
+                                  "sizes": []
+                                },
+                                "typography_text_transform": "uppercase",
+                                "border_border": "solid",
+                                "border_width": {
+                                  "unit": "px",
+                                  "top": "1",
+                                  "right": "1",
+                                  "bottom": "1",
+                                  "left": "1",
+                                  "isLinked": true
+                                },
+                                "border_color": "rgba(255,255,255,.16)",
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "11",
+                                  "right": "20",
+                                  "bottom": "11",
+                                  "left": "20",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            },
+                            {
+                              "id": "0000052",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "YouTube",
+                                "link": {
+                                  "url": "https://www.youtube.com/channel/UCq6eYmmqenOxSosqnJxPqKw",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "background_color": "transparent",
+                                "button_text_color": "#cfd6d9",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Poppins",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_letter_spacing": {
+                                  "unit": "em",
+                                  "size": 0.06,
+                                  "sizes": []
+                                },
+                                "typography_text_transform": "uppercase",
+                                "border_border": "solid",
+                                "border_width": {
+                                  "unit": "px",
+                                  "top": "1",
+                                  "right": "1",
+                                  "bottom": "1",
+                                  "left": "1",
+                                  "isLinked": true
+                                },
+                                "border_color": "rgba(255,255,255,.16)",
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "11",
+                                  "right": "20",
+                                  "bottom": "11",
+                                  "left": "20",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            },
+                            {
+                              "id": "0000053",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "Spotify",
+                                "link": {
+                                  "url": "https://open.spotify.com/show/0hJ1mwx2nzDnSaGtlGYWc9",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "background_color": "transparent",
+                                "button_text_color": "#cfd6d9",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Poppins",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_letter_spacing": {
+                                  "unit": "em",
+                                  "size": 0.06,
+                                  "sizes": []
+                                },
+                                "typography_text_transform": "uppercase",
+                                "border_border": "solid",
+                                "border_width": {
+                                  "unit": "px",
+                                  "top": "1",
+                                  "right": "1",
+                                  "bottom": "1",
+                                  "left": "1",
+                                  "isLinked": true
+                                },
+                                "border_color": "rgba(255,255,255,.16)",
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "11",
+                                  "right": "20",
+                                  "bottom": "11",
+                                  "left": "20",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            },
+                            {
+                              "id": "0000054",
+                              "elType": "widget",
+                              "settings": {
+                                "text": "SoundCloud",
+                                "link": {
+                                  "url": "https://soundcloud.com/inquietar-orden-de-agustinos-recoletos",
+                                  "is_external": "",
+                                  "nofollow": ""
+                                },
+                                "background_color": "transparent",
+                                "button_text_color": "#cfd6d9",
+                                "border_radius": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                },
+                                "typography_typography": "custom",
+                                "typography_font_family": "Poppins",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 13,
+                                  "sizes": []
+                                },
+                                "typography_font_weight": "300",
+                                "typography_letter_spacing": {
+                                  "unit": "em",
+                                  "size": 0.06,
+                                  "sizes": []
+                                },
+                                "typography_text_transform": "uppercase",
+                                "border_border": "solid",
+                                "border_width": {
+                                  "unit": "px",
+                                  "top": "1",
+                                  "right": "1",
+                                  "bottom": "1",
+                                  "left": "1",
+                                  "isLinked": true
+                                },
+                                "border_color": "rgba(255,255,255,.16)",
+                                "text_padding": {
+                                  "unit": "px",
+                                  "top": "11",
+                                  "right": "20",
+                                  "bottom": "11",
+                                  "left": "20",
+                                  "isLinked": false
+                                }
+                              },
+                              "elements": [],
+                              "widgetType": "button"
+                            }
+                          ],
+                          "isInner": false
+                        }
+                      ],
+                      "isInner": true
+                    },
+                    {
+                      "id": "0000058",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "@inquietar.oar",
+                        "header_size": "span",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": {
+                          "unit": "em",
+                          "size": 0.06,
+                          "sizes": []
+                        },
+                        "title_color": "#3bb0ba",
+                        "link": {
+                          "url": "https://www.instagram.com/inquietar.oar/",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "0000060",
+              "elType": "widget",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "spacer"
+            },
+            {
+              "id": "000005f",
+              "elType": "section",
+              "settings": {
+                "gap": "no",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_color": "rgba(255,255,255,.1)",
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "flex_align_items": "center"
+              },
+              "elements": [
+                {
+                  "id": "000005c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 60,
+                    "_inline_size": 60
+                  },
+                  "elements": [
+                    {
+                      "id": "000005b",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<span>© Inquietar. Todos los Derechos Reservados.</span>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "text_color": "#7d888d"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": false
+                },
+                {
+                  "id": "000005e",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 40,
+                    "_inline_size": 40
+                  },
+                  "elements": [
+                    {
+                      "id": "000005d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Política de Privacidad",
+                        "header_size": "span",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "300",
+                        "title_color": "#7d888d",
+                        "align": "right",
+                        "link": {
+                          "url": "#",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    }
+                  ],
+                  "isInner": false
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Inquietar - Footer",
+  "type": "footer"
+}
